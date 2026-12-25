@@ -1,7 +1,7 @@
 {
   "id": "neodex.themesepia",
   "name": "Thème Vieux film",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#f6e7c8",
       "third": "#b5835a",
       "lift": 1.8,
-      "about": "Une pellicule des années 20 : sépia, rayures et grain qui tremblent, perforations de film autour des barres."
+      "about": "Une pellicule des années 20 : sépia, rayures et grain qui tremblent, perforations de film autour des barres.",
+      "css": "sepia.css",
+      "taskbar": "sepia-barre.css"
     }
   ]
 }
